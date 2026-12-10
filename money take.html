@@ -1,0 +1,155 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        
+p{
+    margin: 10px 20px;
+    font-size: 25px;
+    line-height: 1.6;
+   
+}
+h1{
+    text-align: center;
+    margin top: 10px;
+
+}
+h2{
+    font-size: 30px;
+    margin-left: 20px;
+}
+img{
+    display: block;
+    margin: 10px;
+    max-width: 5000px;
+    width: 1000px;
+    height: 600px;
+    border: 2px solid #333;
+    align="center";
+}
+h3{
+    font-size: 25px;
+    margin-left: 20px;
+}
+h4{
+     font-size: 20px;
+    margin-left: 20px;
+}
+nav{
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+    height: 25px;
+
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 50px;
+    font-size: 20px;
+}
+nav a:hover{
+    text-decoration: underline;
+    font-size: 25px;
+}
+header{
+    border:5px solid #333;
+}
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    height: 25px;
+    font-size: 25px;
+}
+p2 :hover{
+    font-size: 35px;
+
+}
+p2{
+    font-size: 30px;
+}
+    </style>
+        <script>
+        function validationform(){
+            let x = document.forms["myforms"]["fname"].value;
+            if(x==""){
+                alert("ERROR IN FORM");
+                return false;
+
+            }
+        }
+    </script>
+    <nav>
+      <a href="Index.html">Index Page </a>
+         <a href="Blood donation information.html">Blood donation </a>
+        <a href="Stem cell donation.html">Stem cell- donation </a>
+        <a href="Money Donation.html">Money Donation </a>
+        <a href="registration.html">Registration</a>
+</nav>
+    <hr> <header style="background-color: pink;text-align: center;padding:20px;"><h1>MONEY TAKING : APPLICATION FORM</h1></header>
+
+</head>
+<hr>
+    <body style="background-color: lightgray;">
+         <div class="Section" style="background-color: lightgoldenrodyellow">
+            <br>
+<h2>
+            <form name="myforms" onsubmit="return validationform()" >
+<br><i>First name</i>:<br>
+<textarea rows="2"cols="25"name="Descrpition"id="Address"></textarea>
+
+<br><br>
+<i>last name</i>:<br>
+<textarea rows="2"cols="25"name="Descrpition"id="Address"></textarea>
+<br><br>
+<i>Age</i>:<br>
+<textarea rows="2"cols="25"name="Descrpition"id="Address"></textarea>
+<br>
+<br>
+<i>Address</i>:<br>
+<textarea rows="5"cols="60"name="Descrpition"id="Address"></textarea>
+<br>
+<br>
+<br><i>City Name</i>:<br>
+<textarea rows="2"cols="25"name="Descrpition"id="Address"></textarea>
+<br><br>
+<br><i>Phone No.</i>:<br>
+<textarea rows="2"cols="25"name="Descrpition"id="Address"></textarea>
+<br><br>
+<br><i>Emergency Phone No.</i>:<br>
+<textarea rows="2"cols="25"name="Descrpition"id="Address"></textarea>
+<br><br>
+<br><i>Email</i>:<br>
+<textarea rows="2"cols="25"name="Descrpition"id="Address"></textarea>
+<br><br>
+<i>Reason of taking Money</i>:<br>
+<textarea rows="5"cols="60"name="Descrpition"id="Address"></textarea>
+<br><br>
+
+
+<i>Mode of Accepting Payment</i>:<br>
+<select value ="Blood Group">id="Mode of Accepting Payment"
+<option value ="Cash">Cash</option>
+<option value ="G-PAY">G-PAY</option>
+<option value ="Phone-pay">Phone-pay</option>
+<option value ="Any other UPI">Any other UPI</option>
+<option value ="Bank Transfer">Bank Transfer</option>
+<option value ="Cheque">Cheque</option>
+</select>
+<br><br>
+<p>NOTE :The Money Donation's Minimum Age limit is from 18 Years ONLY<br><br></p>
+<input type = "submit" name ="fname">
+</form>
+
+
+</h2>
+
+    <footer align="left">&copy | CSS-SLA : HEALTH : DONATIONS | SHAH & ANCHOR | By Khush and Pratham</footer><hr>
+
+</body>
+</html>
